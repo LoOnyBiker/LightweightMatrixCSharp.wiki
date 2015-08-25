@@ -1,3 +1,5 @@
+<a href="#tips2">Jump to Chapter 4</a></p>
+
 <h2 id="tips">Useful Tips Section</h2>
 
 Create matrix is simple! There's a few ways to do it:<br>
