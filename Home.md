@@ -1,0 +1,8 @@
+###Welcome to the LightweightMatrixCSharp wiki!
+
+Create matrix is simple! There's a few ways to do it:<br>
+1. Initiate it as object <br>
+`Matrix m = new Matrix(3,3);`<br>
+<br>
+2. Parse it from string<br>
+`Matrix m = Matrix.Parse("1 2\r\n-3 4.5");`
