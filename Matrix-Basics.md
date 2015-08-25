@@ -14,3 +14,10 @@ or
 <br>
 The other is to parse it from string <br>
 <pre><code>Matrix m = Matrix.Parse("1 2\r\n-3 4.5");</code></pre>
+
+<p>After initialization you're able to do what you want with matrix. It's support such operations as:<br>
+1. Addition<br>
+2. Substraction<br>
+3. Multiplication<br>
+4. Transponation<br>
+5. Invertation<br>
