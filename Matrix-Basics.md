@@ -21,3 +21,13 @@ The other is to parse it from string <br>
 3. Multiplication<br>
 4. Transponation<br>
 5. Invertation<br>
+
+<p>##Addition
+
+<p>##Substraction
+
+<p>##Multiplication
+
+<p>##Transponation
+
+<p>##Invertation
