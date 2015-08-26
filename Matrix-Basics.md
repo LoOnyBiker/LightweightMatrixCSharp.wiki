@@ -1,4 +1,7 @@
-* [Init](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Matrix-Basics#matrix-initialization)
+* [Initialization](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Matrix-Basics#matrix-initialization)
+* [Operations](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Matrix-Basics#operations-with-matrices)
+* [Other operations](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Matrix-Basics#other-operations-with-matrices)
+** [Row-switching](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Matrix-Basics#row-switching)
 
 ###Matrix initialization
 Create matrix is simple! There's a few ways to do it.<br>
