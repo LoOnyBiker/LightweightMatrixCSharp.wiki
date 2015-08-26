@@ -26,3 +26,22 @@ If you're don't want to initialize matrix by yourself use static methods like th
 3. [Multiplication](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Operations:-Multiplication "Multiplication")<br>
 4. [Transponation](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Operations:-Transponation "Transponation")<br>
 5. [Invertation](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Operations:-Invertation "Invertation")<br>
+
+###Other Operations with matrices
+####Row-switching
+<p>The first operation is row-switching. For instance, given the matrix <br>
+![name](http://www.purplemath.com/modules/matrices/rowops04.gif)<br>
+you can switch the rows around to put the matrix into a nicer row arrangement, like this:<br>
+![name](http://www.purplemath.com/modules/matrices/rowops01.gif)<br>
+
+####Row addition
+<p>The second operation is row multiplication. For instance, given the following matrix <br>
+![name](http://www.purplemath.com/modules/matrices/rowops10.gif)<br>
+you can "reduce" (get more leading zeroes in) the second row by adding the first row to it. The result will look like this:<br>
+![name](http://www.purplemath.com/modules/matrices/rowops12.gif)<br>
+
+####Row multiplication
+<p>The last operation is row multiplication. For instance, given the following matrix <br>
+![name](http://www.purplemath.com/modules/matrices/rowops07.gif)<br>
+you can multiply the first row by –1 to get a positive leading value in the first row:<br>
+![name](http://www.purplemath.com/modules/matrices/rowops08.gif)<br>
