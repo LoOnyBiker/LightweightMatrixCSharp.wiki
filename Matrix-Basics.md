@@ -19,6 +19,7 @@ If you're don't want to initialize matrix by yourself use static methods like th
 <pre><code>Matrix m = Matrix.Random(2,2);
 </code></pre>
 
+###Operations with matrices
 <p>After initialization you're able to do what you want with matrix. It's support such operations as:<br>
 1. [Addition](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Operations:-Addition'n'Substraction "Addition")<br>
 2. [Substraction](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Operations:-Addition'n'Substraction "Substraction")<br>
