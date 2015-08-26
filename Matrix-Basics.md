@@ -10,29 +10,18 @@ or
 
 <pre><code>Matrix m = new Matrix(2,2, new double[] {1, 2, -3, 4.5});
 </code></pre>
-
 <br>
 The other is to parse it from string <br>
 <pre><code>Matrix m = Matrix.Parse("1 2\r\n-3 4.5");</code></pre>
 
+<br>
+If you're don't want to initialize matrix by yourself use static methods like these:<br>
+<pre><code>Matrix m = Matrix.Random(2,2);
+</code></pre>
+
 <p>After initialization you're able to do what you want with matrix. It's support such operations as:<br>
-1. Addition<br>
-2. Substraction<br>
-3. Multiplication<br>
-4. Transponation<br>
-5. Invertation<br>
-
-<p>
-##Addition
-
-<p>
-##Substraction
-
-<p>
-##Multiplication
-
-<p>
-##Transponation
-
-<p>
-##Invertation
+1. [Addition](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Operations:-Addition'n'Substraction "Addition")<br>
+2. [Substraction](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Operations:-Addition'n'Substraction "Substraction")<br>
+3. [Multiplication](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Operations:-Multiplication "Multiplication")<br>
+4. [Transponation](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Operations:-Transponation "Transponation")<br>
+5. [Invertation](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Operations:-Invertation "Invertation")<br>
