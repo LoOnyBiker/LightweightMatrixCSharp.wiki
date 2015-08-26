@@ -22,12 +22,17 @@ The other is to parse it from string <br>
 4. Transponation<br>
 5. Invertation<br>
 
-<p>##Addition
+<p>
+##Addition
 
-<p>##Substraction
+<p>
+##Substraction
 
-<p>##Multiplication
+<p>
+##Multiplication
 
-<p>##Transponation
+<p>
+##Transponation
 
-<p>##Invertation
+<p>
+##Invertation
