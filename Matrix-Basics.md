@@ -2,9 +2,9 @@
 1. [Initialization](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Matrix-Basics#matrix-initialization)
 2. [Operations](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Matrix-Basics#operations-with-matrices)
 3. [Other operations](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Matrix-Basics#other-operations-with-matrices)<br>
-3.1. [Row-switching](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Matrix-Basics#row-switching)<br>
-3.2. [Row addition](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Matrix-Basics#row-addition)<br>
-3.3. [Row multiplication](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Matrix-Basics#row-multiplication)
+3.1. [Row-switching](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Matrix-Basics#row-switching-back-to-menu)<br>
+3.2. [Row addition](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Matrix-Basics#row-addition-back-to-menu)<br>
+3.3. [Row multiplication](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Matrix-Basics#row-multiplication-back-to-menu)
 
 ###Matrix initialization ([Back to menu](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Matrix-Basics#current-page-menu))
 Create matrix is simple! There's a few ways to do it.<br>
