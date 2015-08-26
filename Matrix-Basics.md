@@ -1,3 +1,4 @@
+####Current page menu
 1. [Initialization](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Matrix-Basics#matrix-initialization)
 2. [Operations](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Matrix-Basics#operations-with-matrices)
 3. [Other operations](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Matrix-Basics#other-operations-with-matrices)<br>
