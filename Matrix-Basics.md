@@ -6,7 +6,7 @@
 3.2. [Row addition](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Matrix-Basics#row-addition)<br>
 3.3. [Row multiplication](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Matrix-Basics#row-multiplication)
 
-###Matrix initialization
+###Matrix initialization ([Back to menu](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Matrix-Basics#current-page-menu))
 Create matrix is simple! There's a few ways to do it.<br>
 First one is to initiate it as object <br>
     
@@ -27,7 +27,7 @@ If you're don't want to initialize matrix by yourself use static methods like th
 <pre><code>Matrix m = Matrix.Random(2,2);
 </code></pre>
 
-###Operations with matrices
+###Operations with matrices ([Back to menu](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Matrix-Basics#current-page-menu))
 <p>After initialization you're able to do what you want with matrix. It's support such operations as:<br>
 1. [Addition](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Operations:-Addition'n'Substraction "Addition")<br>
 2. [Substraction](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Operations:-Addition'n'Substraction "Substraction")<br>
@@ -36,19 +36,19 @@ If you're don't want to initialize matrix by yourself use static methods like th
 5. [Invertation](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Operations:-Invertation "Invertation")<br>
 
 ###Other Operations with matrices
-####Row-switching
+####Row-switching ([Back to menu](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Matrix-Basics#current-page-menu))
 <p>The first operation is row-switching. For instance, given the matrix <br>
 ![name](http://www.purplemath.com/modules/matrices/rowops04.gif)<br>
 you can switch the rows around to put the matrix into a nicer row arrangement, like this:<br>
 ![name](http://www.purplemath.com/modules/matrices/rowops01.gif)<br>
 
-####Row addition
+####Row addition ([Back to menu](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Matrix-Basics#current-page-menu))
 <p>The second operation is row multiplication. For instance, given the following matrix <br>
 ![name](http://www.purplemath.com/modules/matrices/rowops10.gif)<br>
 you can "reduce" (get more leading zeroes in) the second row by adding the first row to it. The result will look like this:<br>
 ![name](http://www.purplemath.com/modules/matrices/rowops12.gif)<br>
 
-####Row multiplication
+####Row multiplication ([Back to menu](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Matrix-Basics#current-page-menu))
 <p>The last operation is row multiplication. For instance, given the following matrix <br>
 ![name](http://www.purplemath.com/modules/matrices/rowops07.gif)<br>
 you can multiply the first row by –1 to get a positive leading value in the first row:<br>
