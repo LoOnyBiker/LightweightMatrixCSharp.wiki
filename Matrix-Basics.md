@@ -1,6 +1,6 @@
 ####Current page menu
-1. [Initialization](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Matrix-Basics#matrix-initialization)
-2. [Operations](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Matrix-Basics#operations-with-matrices)
+1. [Initialization](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Matrix-Basics#matrix-initialization-back-to-menu)
+2. [Operations](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Matrix-Basics#operations-with-matrices-back-to-menu)
 3. [Other operations](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Matrix-Basics#other-operations-with-matrices)<br>
 3.1. [Row-switching](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Matrix-Basics#row-switching-back-to-menu)<br>
 3.2. [Row addition](https://github.com/LoOnyBiker/LightweightMatrixCSharp/wiki/Matrix-Basics#row-addition-back-to-menu)<br>
